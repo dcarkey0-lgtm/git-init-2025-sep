@@ -1,9 +1,0 @@
-Name: Dipesh Karki
-Section: A
-Roll No: 10
-Days present: 7
-Netlify site URL: https://steprealm.netlify.app/ 
-
-Learnings
------------------
-In the GitHub workshop, I learned how to manage projects with Git, from basics like connecting a repo, checking changes with git diff, using .gitignore, and pushing updates, to fixing mistakes with git rm --cached or git revert. I also explored collaboration through pull requests and cloning repos, and even deployed a project on Netlify, where updates sync automatically from GitHub. Overall, I now see GitHub as a powerful tool for version control, teamwork, and deployment which is a solid first step into real-world development.
